@@ -1,0 +1,22 @@
+{
+  "wheel_id": 974,
+  "structure": "umbrella",
+  "slug": "melbourneeastkitchenrenovation-157",
+  "project": "kitchen-renovations-eastern-melbourne-council-and-approvals-9cc",
+  "parent_t1_ref": "melbourneeastkitchenrenovation-016",
+  "node_role": "buffer",
+  "money_target": "melbourneeastkitchenrenovation.com.au",
+  "primary_kw": "kitchen renovations eastern melbourne council and approvals",
+  "intended_url": "https://aumedia.neocities.org/kitchen-renovations-eastern-melbourne-council-and-approvals-9cc/",
+  "tier": "T2",
+  "writeback_nonce": "234534e96f01a29c",
+  "links": [
+    {
+      "target_url": "https://cloudsites-hub.pages.dev/sites-01/kitchen-renovations-eastern-melbourne-melbourneeastkitchenrenovation-016/",
+      "anchor": "Kitchen Renovations Eastern Melbourne: 2026 Guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "topical"
+    }
+  ]
+}
